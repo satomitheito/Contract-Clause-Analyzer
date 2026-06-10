@@ -1,0 +1,89 @@
+[
+  {
+    "id": 1,
+    "text": "This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware.",
+    "section": "General",
+    "clause_type": "Governing Law",
+    "confidence": 0.99,
+    "risk_score": 0.15,
+    "risk_factors": [
+      "No specification of which Delaware laws apply (substantive vs. procedural)",
+      "Missing choice of law conflict principles statement",
+      "No exclusion of application of other jurisdictions' laws",
+      "Absence of severability clause coordination with governing law"
+    ]
+  },
+  {
+    "id": 2,
+    "text": "During the term of this Agreement and for a period of two years thereafter, the Employee shall not directly or indirectly engage in any business that competes with the Company.",
+    "section": "Restrictive Covenants",
+    "clause_type": "Non-Compete",
+    "confidence": 0.95,
+    "risk_score": 0.75,
+    "risk_factors": [
+      "Overly broad 'any business that competes' language lacks specific definition of restricted activities",
+      "No geographic limitation specified, potentially creating global restriction",
+      "No limitation on business sectors or technology areas, applying to all company operations",
+      "Undefined term 'indirectly engage' could be interpreted expansively",
+      "No carve-outs for legitimate activities such as passive investments or unrelated ventures",
+      "Two-year restriction period may be enforceable but is on the longer end of typical ranges",
+      "Missing definition of what constitutes 'competition' with the Company",
+      "No consideration or compensation specified for the non-compete restriction"
+    ]
+  },
+  {
+    "id": 3,
+    "text": "Either party may terminate this Agreement at any time upon thirty (30) days prior written notice to the other party.",
+    "section": "Termination",
+    "clause_type": "Termination For Convenience",
+    "confidence": 0.95,
+    "risk_score": 0.7,
+    "risk_factors": [
+      "Unrestricted termination right allows either party to exit without cause or justification",
+      "No distinction between termination rights for service provider vs. client, creating potential imbalance",
+      "Missing provisions for wind-down obligations, transition assistance, or knowledge transfer",
+      "No specification of consequences for early termination (e.g., penalties, payment obligations, survival clauses)",
+      "Ambiguity regarding whether ongoing obligations (confidentiality, indemnification) survive termination",
+      "No clarity on payment for partially completed work or services rendered through termination date",
+      "Short 30-day notice period may be insufficient for complex transitions or critical service dependencies",
+      "Silent on handling of proprietary materials, data, or work product upon termination"
+    ]
+  },
+  {
+    "id": 4,
+    "text": "The Company shall indemnify and hold harmless the Contractor from any claims, damages, or expenses arising from the Company's breach of this Agreement.",
+    "section": "Liability",
+    "clause_type": "Indemnification",
+    "confidence": 0.95,
+    "risk_score": 0.72,
+    "risk_factors": [
+      "Unilateral indemnification heavily favors Contractor - Company assumes broad liability",
+      "No reciprocal indemnification clause for Contractor's breaches",
+      "Undefined scope of 'claims, damages, or expenses' - no cap or limitation",
+      "Missing causation requirement - does not require direct causation from breach",
+      "No mitigation obligation for indemnitee to reduce losses",
+      "Absent carve-outs for indemnitee's own negligence or willful misconduct",
+      "No procedural requirements for notice, defense, or settlement approval",
+      "Overly broad trigger 'arising from' creates ambiguity in scope",
+      "Missing definition of what constitutes a compensable breach",
+      "No time limitation or survival period specified"
+    ]
+  },
+  {
+    "id": 5,
+    "text": "The Licensor grants to the Licensee a non-exclusive, non-transferable license to use the Software solely for internal business purposes.",
+    "section": "License",
+    "clause_type": "Non-Transferable License",
+    "confidence": 0.95,
+    "risk_score": 0.35,
+    "risk_factors": [
+      "Lack of clarity on what constitutes 'internal business purposes' - could lead to disputes over permitted use scope",
+      "Missing definitions for key terms like 'Software' and 'Licensee'",
+      "No explicit prohibition language on sublicensing or assignment - only states license is 'non-transferable' without consequences",
+      "Absence of remedies or enforcement mechanisms for unauthorized transfer attempts",
+      "No carve-outs for permitted transfers (e.g., to successors, acquired entities, or with licensor consent)",
+      "Undefined scope of 'non-exclusive' nature and its interaction with the non-transferability restriction",
+      "Missing provisions addressing what happens to license upon company merger, acquisition, or bankruptcy"
+    ]
+  }
+]

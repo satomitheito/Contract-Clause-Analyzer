@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "text": "This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware.",
+    "section": "General",
+    "clause_type": "Governing Law",
+    "confidence": 0.99,
+    "risk_score": 0.2,
+    "risk_factors": [
+      "Missing forum selection clause"
+    ],
+    "benchmark_similarity": 0.95,
+    "benchmark_source": "CUAD industry norms"
+  },
+  {
+    "id": 2,
+    "text": "During the term of this Agreement and for a period of two years thereafter, the Employee shall not directly or indirectly engage in any business that competes with the Company.",
+    "section": "Restrictive Covenants",
+    "clause_type": "Non-Compete",
+    "confidence": 0.95,
+    "risk_score": 0.72,
+    "risk_factors": [
+      "Overly broad scope",
+      "No geographic limitation"
+    ],
+    "benchmark_similarity": 0.65,
+    "benchmark_source": "CUAD industry norms"
+  },
+  {
+    "id": 3,
+    "text": "Either party may terminate this Agreement at any time upon thirty (30) days prior written notice to the other party.",
+    "section": "Termination",
+    "clause_type": "Termination For Convenience",
+    "confidence": 0.95,
+    "risk_score": 0.75,
+    "risk_factors": [
+      "No wind-down costs",
+      "No cure period"
+    ],
+    "benchmark_similarity": 0.75,
+    "benchmark_source": "CUAD industry norms"
+  },
+  {
+    "id": 4,
+    "text": "The Company shall indemnify and hold harmless the Contractor from any claims, damages, or expenses arising from the Company's breach of this Agreement.",
+    "section": "Liability",
+    "clause_type": "Indemnification",
+    "confidence": 0.95,
+    "risk_score": 0.72,
+    "risk_factors": [
+      "One-directional only",
+      "Narrow scope"
+    ],
+    "benchmark_similarity": 0.65,
+    "benchmark_source": "CUAD industry norms"
+  },
+  {
+    "id": 5,
+    "text": "The Licensor grants to the Licensee a non-exclusive, non-transferable license to use the Software solely for internal business purposes.",
+    "section": "License",
+    "clause_type": "Non-Transferable License",
+    "confidence": 0.95,
+    "risk_score": 0.65,
+    "risk_factors": [
+      "Undefined internal business purposes"
+    ],
+    "benchmark_similarity": 0.85,
+    "benchmark_source": "CUAD industry norms"
+  }
+]

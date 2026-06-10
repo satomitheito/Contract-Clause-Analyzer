@@ -1,0 +1,2648 @@
+{
+  "total_cases": 50,
+  "errors": 0,
+  "overall_scores": {
+    "BenchmarkSimilarityValidity": {
+      "average": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "count": 50
+    },
+    "ClassificationValidity": {
+      "average": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "count": 50
+    },
+    "ClauseStructureValidity": {
+      "average": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "count": 50
+    },
+    "ExpectedClauseType": {
+      "average": 0.9,
+      "min": 0.0,
+      "max": 1.0,
+      "count": 50
+    },
+    "Latency": {
+      "average": 0.765,
+      "min": 0.75,
+      "max": 1.0,
+      "count": 50
+    },
+    "NoError": {
+      "average": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "count": 50
+    },
+    "OutputStructureValidity": {
+      "average": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "count": 50
+    },
+    "RiskFactorsPresence": {
+      "average": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "count": 45
+    },
+    "RiskScoreValidity": {
+      "average": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "count": 50
+    }
+  },
+  "per_category": {
+    "agency_agreement": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ExpectedClauseType": {
+        "average": 1.0,
+        "count": 1
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 1
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 1
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "RiskFactorsPresence": {
+        "average": 1.0,
+        "count": 1
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 1
+      }
+    },
+    "commercial_lease": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ExpectedClauseType": {
+        "average": 1.0,
+        "count": 1
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 1
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 1
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 1
+      }
+    },
+    "consulting_agreement": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ExpectedClauseType": {
+        "average": 0.6667,
+        "count": 2
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 2
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 2
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "RiskFactorsPresence": {
+        "average": 1.0,
+        "count": 2
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 2
+      }
+    },
+    "data_processing_agreement": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ExpectedClauseType": {
+        "average": 1.0,
+        "count": 2
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 2
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 2
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "RiskFactorsPresence": {
+        "average": 1.0,
+        "count": 2
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 2
+      }
+    },
+    "distribution_agreement": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ExpectedClauseType": {
+        "average": 1.0,
+        "count": 1
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 1
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 1
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "RiskFactorsPresence": {
+        "average": 1.0,
+        "count": 1
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 1
+      }
+    },
+    "distributor_agreement": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 3
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 3
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 3
+      },
+      "ExpectedClauseType": {
+        "average": 1.0,
+        "count": 3
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 3
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 3
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 3
+      },
+      "RiskFactorsPresence": {
+        "average": 1.0,
+        "count": 3
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 3
+      }
+    },
+    "employment_contract": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 4
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 4
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 4
+      },
+      "ExpectedClauseType": {
+        "average": 1.0,
+        "count": 4
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 4
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 4
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 4
+      },
+      "RiskFactorsPresence": {
+        "average": 1.0,
+        "count": 3
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 4
+      }
+    },
+    "enterprise_software": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ExpectedClauseType": {
+        "average": 1.0,
+        "count": 1
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 1
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 1
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "RiskFactorsPresence": {
+        "average": 1.0,
+        "count": 1
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 1
+      }
+    },
+    "franchise_agreement": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 5
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 5
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 5
+      },
+      "ExpectedClauseType": {
+        "average": 0.9333,
+        "count": 5
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 5
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 5
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 5
+      },
+      "RiskFactorsPresence": {
+        "average": 1.0,
+        "count": 5
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 5
+      }
+    },
+    "joint_venture": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ExpectedClauseType": {
+        "average": 0.6667,
+        "count": 1
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 1
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 1
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "RiskFactorsPresence": {
+        "average": 1.0,
+        "count": 1
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 1
+      }
+    },
+    "master_service_agreement": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ExpectedClauseType": {
+        "average": 1.0,
+        "count": 2
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 2
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 2
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "RiskFactorsPresence": {
+        "average": 1.0,
+        "count": 2
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 2
+      }
+    },
+    "nda": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ExpectedClauseType": {
+        "average": 1.0,
+        "count": 1
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 1
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 1
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 1
+      }
+    },
+    "nda_services_agreement": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ExpectedClauseType": {
+        "average": 1.0,
+        "count": 2
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 2
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 2
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "RiskFactorsPresence": {
+        "average": 1.0,
+        "count": 2
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 2
+      }
+    },
+    "partnership_agreement": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ExpectedClauseType": {
+        "average": 1.0,
+        "count": 1
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 1
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 1
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "RiskFactorsPresence": {
+        "average": 1.0,
+        "count": 1
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 1
+      }
+    },
+    "research_collaboration": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ExpectedClauseType": {
+        "average": 0.5,
+        "count": 2
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 2
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 2
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "RiskFactorsPresence": {
+        "average": 1.0,
+        "count": 2
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 2
+      }
+    },
+    "reseller_agreement": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ExpectedClauseType": {
+        "average": 1.0,
+        "count": 2
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 2
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 2
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "RiskFactorsPresence": {
+        "average": 1.0,
+        "count": 2
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 2
+      }
+    },
+    "saas_agreement": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 3
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 3
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 3
+      },
+      "ExpectedClauseType": {
+        "average": 1.0,
+        "count": 3
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 3
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 3
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 3
+      },
+      "RiskFactorsPresence": {
+        "average": 1.0,
+        "count": 3
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 3
+      }
+    },
+    "services_agreement": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 7
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 7
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 7
+      },
+      "ExpectedClauseType": {
+        "average": 0.9048,
+        "count": 7
+      },
+      "Latency": {
+        "average": 0.7857,
+        "count": 7
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 7
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 7
+      },
+      "RiskFactorsPresence": {
+        "average": 1.0,
+        "count": 7
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 7
+      }
+    },
+    "software_license": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 3
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 3
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 3
+      },
+      "ExpectedClauseType": {
+        "average": 1.0,
+        "count": 3
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 3
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 3
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 3
+      },
+      "RiskFactorsPresence": {
+        "average": 1.0,
+        "count": 3
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 3
+      }
+    },
+    "strategic_alliance": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ExpectedClauseType": {
+        "average": 0.0,
+        "count": 1
+      },
+      "Latency": {
+        "average": 1.0,
+        "count": 1
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 1
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 1
+      }
+    },
+    "supply_agreement": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ExpectedClauseType": {
+        "average": 1.0,
+        "count": 2
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 2
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 2
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "RiskFactorsPresence": {
+        "average": 1.0,
+        "count": 2
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 2
+      }
+    },
+    "technology_licensing": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "ExpectedClauseType": {
+        "average": 0.3333,
+        "count": 1
+      },
+      "Latency": {
+        "average": 1.0,
+        "count": 1
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 1
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 1
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 1
+      }
+    },
+    "technology_transfer": {
+      "BenchmarkSimilarityValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ClassificationValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ClauseStructureValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "ExpectedClauseType": {
+        "average": 0.8333,
+        "count": 2
+      },
+      "Latency": {
+        "average": 0.75,
+        "count": 2
+      },
+      "NoError": {
+        "average": 1.0,
+        "count": 2
+      },
+      "OutputStructureValidity": {
+        "average": 1.0,
+        "count": 2
+      },
+      "RiskFactorsPresence": {
+        "average": 1.0,
+        "count": 2
+      },
+      "RiskScoreValidity": {
+        "average": 1.0,
+        "count": 2
+      }
+    }
+  },
+  "per_case": [
+    {
+      "input_preview": "SECTION 1. EXCLUSIVITY\nCompany hereby grants Distributor the exclusive right to market, sell, and distribute the Product",
+      "category": "distributor_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Effective Date",
+            "Exclusivity",
+            "Governing Law"
+          ],
+          "found_types": [
+            "Effective Date",
+            "Exclusivity",
+            "Governing Law"
+          ],
+          "matched_types": [
+            "Effective Date",
+            "Exclusivity",
+            "Governing Law"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 1.1 NON-COMPETE OBLIGATIONS\nEmployee agrees that for a period of five (5) years following termination of employm",
+      "category": "employment_contract",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Liquidated Damages",
+            "Non-Compete",
+            "Termination For Convenience"
+          ],
+          "found_types": [
+            "Liquidated Damages",
+            "Non-Compete",
+            "Termination For Convenience"
+          ],
+          "matched_types": [
+            "Liquidated Damages",
+            "Non-Compete",
+            "Termination For Convenience"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "ARTICLE I - IP OWNERSHIP ASSIGNMENT\nConsultant hereby irrevocably assigns to Client all right, title, and interest in an",
+      "category": "consulting_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 0.6667,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Audit Rights",
+            "Ip Ownership Assignment",
+            "License Grant"
+          ],
+          "found_types": [
+            "Audit Rights",
+            "IP Ownership Assignment",
+            "License Grant"
+          ],
+          "matched_types": [
+            "Audit Rights",
+            "License Grant"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 3. MINIMUM COMMITMENT\nDistributor agrees to purchase a minimum of 10,000 units of the Products per calendar quar",
+      "category": "distributor_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Minimum Commitment",
+            "Price Restrictions",
+            "Revenue/Profit Sharing"
+          ],
+          "found_types": [
+            "Minimum Commitment",
+            "Price Restrictions",
+            "Revenue/Profit Sharing"
+          ],
+          "matched_types": [
+            "Minimum Commitment",
+            "Price Restrictions",
+            "Revenue/Profit Sharing"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 7. CAP ON LIABILITY\nExcept for breaches of confidentiality obligations or indemnification obligations, in no eve",
+      "category": "services_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Cap On Liability",
+            "Insurance",
+            "Uncapped Liability"
+          ],
+          "found_types": [
+            "Cap On Liability",
+            "Insurance",
+            "Uncapped Liability"
+          ],
+          "matched_types": [
+            "Cap On Liability",
+            "Insurance",
+            "Uncapped Liability"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 2.1 ANTI-ASSIGNMENT\nNeither party may assign, transfer, delegate, or sublicense any of its rights or obligations",
+      "category": "services_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Anti-Assignment",
+            "Change Of Control",
+            "Notice Period To Terminate Renewal"
+          ],
+          "found_types": [
+            "Anti-Assignment",
+            "Change Of Control",
+            "Notice Period To Terminate Renewal"
+          ],
+          "matched_types": [
+            "Anti-Assignment",
+            "Change Of Control",
+            "Notice Period To Terminate Renewal"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "ARTICLE IV - RENEWAL TERM\nUnless terminated as set forth herein, this Agreement shall automatically renew for additional",
+      "category": "distributor_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Most Favored Nation",
+            "Renewal Term",
+            "Rofr/Rofo/Rofn"
+          ],
+          "found_types": [
+            "Most Favored Nation",
+            "Renewal Term",
+            "Rofr/Rofo/Rofn"
+          ],
+          "matched_types": [
+            "Most Favored Nation",
+            "Renewal Term",
+            "Rofr/Rofo/Rofn"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "This Strategic Alliance Agreement (the \"Agreement\") is entered into as of March 15, 2024 (the \"Effective Date\") by and b",
+      "category": "strategic_alliance",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 0.0,
+        "RiskScoreValidity": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 1.0,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Agreement Date",
+            "Effective Date",
+            "Parties"
+          ],
+          "found_types": [
+            "Document Name",
+            "Other"
+          ],
+          "matched_types": []
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 5.1 NON-DISPARAGEMENT\nEach party agrees that, during the Term of this Agreement and for a period of three (3) ye",
+      "category": "nda_services_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Covenant Not To Sue",
+            "No-Solicit Of Employees",
+            "Non-Disparagement"
+          ],
+          "found_types": [
+            "Covenant Not To Sue",
+            "No-Solicit Of Employees",
+            "Non-Disparagement"
+          ],
+          "matched_types": [
+            "Covenant Not To Sue",
+            "No-Solicit Of Employees",
+            "Non-Disparagement"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "ARTICLE 3. PERPETUAL AND IRREVOCABLE LICENSE\nSubject to full payment of all fees specified in Schedule A, Licensor hereb",
+      "category": "software_license",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Irrevocable Or Perpetual License",
+            "Source Code Escrow",
+            "Warranty Duration"
+          ],
+          "found_types": [
+            "Irrevocable Or Perpetual License",
+            "Source Code Escrow",
+            "Warranty Duration"
+          ],
+          "matched_types": [
+            "Irrevocable Or Perpetual License",
+            "Source Code Escrow",
+            "Warranty Duration"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 6. UNLIMITED ENTERPRISE LICENSE\nSubject to the terms herein, Vendor grants Customer an enterprise-wide, unlimite",
+      "category": "saas_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Affiliate License-Licensee",
+            "Non-Transferable License",
+            "Unlimited/All-You-Can-Eat-License"
+          ],
+          "found_types": [
+            "Affiliate License-Licensee",
+            "Non-Transferable License",
+            "Unlimited/All-You-Can-Eat-License"
+          ],
+          "matched_types": [
+            "Affiliate License-Licensee",
+            "Non-Transferable License",
+            "Unlimited/All-You-Can-Eat-License"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "ARTICLE 2.1 JOINT IP OWNERSHIP\nAny intellectual property jointly conceived, created, or reduced to practice by employees",
+      "category": "joint_venture",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 0.6667,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Joint Ip Ownership",
+            "Post-Termination Services",
+            "Third Party Beneficiary"
+          ],
+          "found_types": [
+            "Joint IP Ownership",
+            "Post-Termination Services",
+            "Third Party Beneficiary"
+          ],
+          "matched_types": [
+            "Post-Termination Services",
+            "Third Party Beneficiary"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 9. NO-SOLICIT OF CUSTOMERS\nDuring the Term of this Agreement and for a period of eighteen (18) months following ",
+      "category": "reseller_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Competitive Restriction Exception",
+            "No-Solicit Of Customers",
+            "Volume Restriction"
+          ],
+          "found_types": [
+            "Competitive Restriction Exception",
+            "No-Solicit Of Customers",
+            "Volume Restriction"
+          ],
+          "matched_types": [
+            "Competitive Restriction Exception",
+            "No-Solicit Of Customers",
+            "Volume Restriction"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "CLAUSE 1. EXPIRATION DATE\nThis Agreement shall expire on December 31, 2026 (the \"Expiration Date\"), unless earlier termi",
+      "category": "supply_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Expiration Date",
+            "Governing Law",
+            "Warranty Duration"
+          ],
+          "found_types": [
+            "Expiration Date",
+            "Governing Law",
+            "Warranty Duration"
+          ],
+          "matched_types": [
+            "Expiration Date",
+            "Governing Law",
+            "Warranty Duration"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "RECITALS AND PARTIES\nThis Franchise Agreement (the \"Agreement\") is entered into as of November 1, 2024 (the \"Agreement D",
+      "category": "franchise_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 0.6667,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Agreement Date",
+            "Effective Date",
+            "Parties"
+          ],
+          "found_types": [
+            "Effective Date",
+            "Other",
+            "Parties"
+          ],
+          "matched_types": [
+            "Effective Date",
+            "Parties"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "ARTICLE 1. EFFECTIVE DATE\nThis Supply Agreement is effective as of February 15, 2025, upon execution by both parties. Al",
+      "category": "supply_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Effective Date",
+            "Governing Law",
+            "Warranty Duration"
+          ],
+          "found_types": [
+            "Effective Date",
+            "Governing Law",
+            "Warranty Duration"
+          ],
+          "matched_types": [
+            "Effective Date",
+            "Governing Law",
+            "Warranty Duration"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 1. EFFECTIVE DATE\nThis Non-Disclosure Agreement is effective as of September 10, 2024, upon execution by both pa",
+      "category": "nda",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Effective Date",
+            "Governing Law",
+            "Non-Disparagement"
+          ],
+          "found_types": [
+            "Effective Date",
+            "Governing Law",
+            "Non-Disparagement"
+          ],
+          "matched_types": [
+            "Effective Date",
+            "Governing Law",
+            "Non-Disparagement"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 4. TERMINATION FOR CONVENIENCE\nEither party may terminate this employment agreement at any time and for any reas",
+      "category": "employment_contract",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Governing Law",
+            "Notice Period To Terminate Renewal",
+            "Termination For Convenience"
+          ],
+          "found_types": [
+            "Governing Law",
+            "Notice Period To Terminate Renewal",
+            "Termination For Convenience"
+          ],
+          "matched_types": [
+            "Governing Law",
+            "Notice Period To Terminate Renewal",
+            "Termination For Convenience"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION A. LICENSE GRANT\nLicensor grants Licensee a non-exclusive, non-transferable, royalty-bearing license to use the ",
+      "category": "technology_licensing",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 0.3333,
+        "RiskScoreValidity": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 1.0,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Governing Law",
+            "License Grant",
+            "Warranty Duration"
+          ],
+          "found_types": [
+            "Governing Law"
+          ],
+          "matched_types": [
+            "Governing Law"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "CLAUSE 1. EXPIRATION DATE\nThe initial lease term shall expire on June 30, 2028 (the \"Initial Expiration Date\"), unless e",
+      "category": "commercial_lease",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Expiration Date",
+            "Governing Law",
+            "Renewal Term"
+          ],
+          "found_types": [
+            "Expiration Date",
+            "Governing Law",
+            "Renewal Term"
+          ],
+          "matched_types": [
+            "Expiration Date",
+            "Governing Law",
+            "Renewal Term"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "PREAMBLE\nThis Master Services Agreement (the \"Agreement\") is made as of April 5, 2025 (the \"Agreement Date\") between Nex",
+      "category": "services_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 0.3333,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 1.0,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Agreement Date",
+            "Effective Date",
+            "Parties"
+          ],
+          "found_types": [
+            "Document Name",
+            "Effective Date",
+            "Other"
+          ],
+          "matched_types": [
+            "Effective Date"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 1. EXCLUSIVITY\nFranchisor grants Franchisee the exclusive right to operate a FreshBurger franchise within the Pr",
+      "category": "franchise_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Exclusivity",
+            "Non-Compete",
+            "Revenue/Profit Sharing"
+          ],
+          "found_types": [
+            "Exclusivity",
+            "Non-Compete",
+            "Revenue/Profit Sharing"
+          ],
+          "matched_types": [
+            "Exclusivity",
+            "Non-Compete",
+            "Revenue/Profit Sharing"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 8. AUDIT RIGHTS\nClient shall have the right to audit Processor's data handling practices and security controls n",
+      "category": "data_processing_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Audit Rights",
+            "Cap On Liability",
+            "Insurance"
+          ],
+          "found_types": [
+            "Audit Rights",
+            "Cap On Liability",
+            "Insurance"
+          ],
+          "matched_types": [
+            "Audit Rights",
+            "Cap On Liability",
+            "Insurance"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 12. ANTI-ASSIGNMENT\nNeither party may assign its rights or delegate its obligations under this Agreement without",
+      "category": "master_service_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Anti-Assignment",
+            "Notice Period To Terminate Renewal",
+            "Renewal Term"
+          ],
+          "found_types": [
+            "Anti-Assignment",
+            "Notice Period To Terminate Renewal",
+            "Renewal Term"
+          ],
+          "matched_types": [
+            "Anti-Assignment",
+            "Notice Period To Terminate Renewal",
+            "Renewal Term"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "CLAUSE 4. PROFIT DISTRIBUTION\nNet profits of the joint venture shall be distributed quarterly: sixty-five percent (65%) ",
+      "category": "partnership_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Anti-Assignment",
+            "Change Of Control",
+            "Revenue/Profit Sharing"
+          ],
+          "found_types": [
+            "Anti-Assignment",
+            "Change Of Control",
+            "Revenue/Profit Sharing"
+          ],
+          "matched_types": [
+            "Anti-Assignment",
+            "Change Of Control",
+            "Revenue/Profit Sharing"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 3. EXCLUSIVITY\nPrincipal grants Agent the exclusive right to solicit orders for Principal's Products within the ",
+      "category": "agency_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Exclusivity",
+            "No-Solicit Of Customers",
+            "Price Restrictions"
+          ],
+          "found_types": [
+            "Exclusivity",
+            "No-Solicit Of Customers",
+            "Price Restrictions"
+          ],
+          "matched_types": [
+            "Exclusivity",
+            "No-Solicit Of Customers",
+            "Price Restrictions"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 8. NON-DISPARAGEMENT\nEmployee agrees not to make negative, disparaging, or defamatory public statements about Em",
+      "category": "employment_contract",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "No-Solicit Of Customers",
+            "No-Solicit Of Employees",
+            "Non-Disparagement"
+          ],
+          "found_types": [
+            "No-Solicit Of Customers",
+            "No-Solicit Of Employees",
+            "Non-Disparagement"
+          ],
+          "matched_types": [
+            "No-Solicit Of Customers",
+            "No-Solicit Of Employees",
+            "Non-Disparagement"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 4. LICENSE GRANT\nLicensor grants Licensee a non-exclusive, worldwide license to use, reproduce, and distribute t",
+      "category": "software_license",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "License Grant",
+            "Non-Transferable License",
+            "Warranty Duration"
+          ],
+          "found_types": [
+            "License Grant",
+            "Non-Transferable License",
+            "Warranty Duration"
+          ],
+          "matched_types": [
+            "License Grant",
+            "Non-Transferable License",
+            "Warranty Duration"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 11. AUDIT RIGHTS\nVendor grants Customer the right to audit Vendor's security and compliance controls once per ye",
+      "category": "saas_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Audit Rights",
+            "Cap On Liability",
+            "Insurance"
+          ],
+          "found_types": [
+            "Audit Rights",
+            "Cap On Liability",
+            "Insurance"
+          ],
+          "matched_types": [
+            "Audit Rights",
+            "Cap On Liability",
+            "Insurance"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 6. MINIMUM PURCHASE COMMITMENT\nReseller agrees to purchase not less than $250,000 of Products per calendar year.",
+      "category": "reseller_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Minimum Commitment",
+            "Price Restrictions",
+            "Volume Restriction"
+          ],
+          "found_types": [
+            "Minimum Commitment",
+            "Price Restrictions",
+            "Volume Restriction"
+          ],
+          "matched_types": [
+            "Minimum Commitment",
+            "Price Restrictions",
+            "Volume Restriction"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "ARTICLE 5. SOURCE CODE ESCROW\nLicensor shall deposit all source code, algorithms, and design documentation for the Techn",
+      "category": "technology_transfer",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Non-Transferable License",
+            "Source Code Escrow",
+            "Warranty Duration"
+          ],
+          "found_types": [
+            "Non-Transferable License",
+            "Source Code Escrow",
+            "Warranty Duration"
+          ],
+          "matched_types": [
+            "Non-Transferable License",
+            "Source Code Escrow",
+            "Warranty Duration"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 14. LIQUIDATED DAMAGES\nIn the event of Service Provider's failure to meet the service levels specified in the SL",
+      "category": "services_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Cap On Liability",
+            "Liquidated Damages",
+            "Post-Termination Services"
+          ],
+          "found_types": [
+            "Cap On Liability",
+            "Liquidated Damages",
+            "Post-Termination Services"
+          ],
+          "matched_types": [
+            "Cap On Liability",
+            "Liquidated Damages",
+            "Post-Termination Services"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 18. RENEWAL TERM\nFranchisee shall have the option to renew this Franchise Agreement for successive five (5) year",
+      "category": "franchise_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Anti-Assignment",
+            "Change Of Control",
+            "Renewal Term"
+          ],
+          "found_types": [
+            "Anti-Assignment",
+            "Change Of Control",
+            "Renewal Term"
+          ],
+          "matched_types": [
+            "Anti-Assignment",
+            "Change Of Control",
+            "Renewal Term"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 3. COVENANT NOT TO SUE\nEach party covenants not to bring or maintain any claim, action, or proceeding against th",
+      "category": "nda_services_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Covenant Not To Sue",
+            "Governing Law",
+            "Non-Disparagement"
+          ],
+          "found_types": [
+            "Covenant Not To Sue",
+            "Governing Law",
+            "Non-Disparagement"
+          ],
+          "matched_types": [
+            "Covenant Not To Sue",
+            "Governing Law",
+            "Non-Disparagement"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 5. LICENSE GRANT\nSubject to payment of the license fees set forth in Schedule A, Vendor grants Customer a non-ex",
+      "category": "software_license",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Affiliate License-Licensor",
+            "License Grant",
+            "Non-Transferable License"
+          ],
+          "found_types": [
+            "Affiliate License-Licensor",
+            "License Grant",
+            "Non-Transferable License"
+          ],
+          "matched_types": [
+            "Affiliate License-Licensor",
+            "License Grant",
+            "Non-Transferable License"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 9. THIRD PARTY BENEFICIARIES\nClient's parent company and subsidiaries are hereby designated as intended third-pa",
+      "category": "master_service_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Insurance",
+            "Third Party Beneficiary",
+            "Uncapped Liability"
+          ],
+          "found_types": [
+            "Insurance",
+            "Third Party Beneficiary",
+            "Uncapped Liability"
+          ],
+          "matched_types": [
+            "Insurance",
+            "Third Party Beneficiary",
+            "Uncapped Liability"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "ARTICLE 6. JOINT IP OWNERSHIP\nInventions and discoveries arising from activities conducted jointly by both parties' rese",
+      "category": "research_collaboration",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 0.6667,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Audit Rights",
+            "Joint Ip Ownership",
+            "Revenue/Profit Sharing"
+          ],
+          "found_types": [
+            "Audit Rights",
+            "Joint IP Ownership",
+            "Revenue/Profit Sharing"
+          ],
+          "matched_types": [
+            "Audit Rights",
+            "Revenue/Profit Sharing"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 12. NON-COMPETE\nEmployee agrees that for three (3) years following termination, Employee shall not directly or i",
+      "category": "employment_contract",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Liquidated Damages",
+            "No-Solicit Of Customers",
+            "Non-Compete"
+          ],
+          "found_types": [
+            "Liquidated Damages",
+            "No-Solicit Of Customers",
+            "Non-Compete"
+          ],
+          "matched_types": [
+            "Liquidated Damages",
+            "No-Solicit Of Customers",
+            "Non-Compete"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 22. MOST FAVORED NATION\nFranchisor represents that the royalty rates and marketing fund contributions charged to",
+      "category": "franchise_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Most Favored Nation",
+            "Revenue/Profit Sharing",
+            "Rofr/Rofo/Rofn"
+          ],
+          "found_types": [
+            "Most Favored Nation",
+            "Revenue/Profit Sharing",
+            "Rofr/Rofo/Rofn"
+          ],
+          "matched_types": [
+            "Most Favored Nation",
+            "Revenue/Profit Sharing",
+            "Rofr/Rofo/Rofn"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 7. PERPETUAL LICENSE\nIn consideration of the technology transfer fees in Schedule B, Licensor grants to Licensee",
+      "category": "technology_transfer",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 0.6667,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Irrevocable Or Perpetual License",
+            "Joint Ip Ownership",
+            "Source Code Escrow"
+          ],
+          "found_types": [
+            "Irrevocable Or Perpetual License",
+            "Joint IP Ownership",
+            "Source Code Escrow"
+          ],
+          "matched_types": [
+            "Irrevocable Or Perpetual License",
+            "Source Code Escrow"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 15. CHANGE OF CONTROL\n\"Change of Control\" includes any merger, consolidation, sale of substantially all assets, ",
+      "category": "services_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Anti-Assignment",
+            "Change Of Control",
+            "Rofr/Rofo/Rofn"
+          ],
+          "found_types": [
+            "Anti-Assignment",
+            "Change Of Control",
+            "Rofr/Rofo/Rofn"
+          ],
+          "matched_types": [
+            "Anti-Assignment",
+            "Change Of Control",
+            "Rofr/Rofo/Rofn"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 10. IP OWNERSHIP ASSIGNMENT\nAll intellectual property created solely by University researchers in connection wit",
+      "category": "research_collaboration",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 0.3333,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Ip Ownership Assignment",
+            "Joint Ip Ownership",
+            "License Grant"
+          ],
+          "found_types": [
+            "IP Ownership Assignment",
+            "Joint IP Ownership",
+            "License Grant"
+          ],
+          "matched_types": [
+            "License Grant"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 4. UNLIMITED ENTERPRISE LICENSE\nVendor grants Customer an unrestricted, unlimited license to deploy and use the ",
+      "category": "enterprise_software",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Affiliate License-Licensee",
+            "Post-Termination Services",
+            "Unlimited/All-You-Can-Eat-License"
+          ],
+          "found_types": [
+            "Affiliate License-Licensee",
+            "Post-Termination Services",
+            "Unlimited/All-You-Can-Eat-License"
+          ],
+          "matched_types": [
+            "Affiliate License-Licensee",
+            "Post-Termination Services",
+            "Unlimited/All-You-Can-Eat-License"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 18. POST-TERMINATION OBLIGATIONS\nFollowing any termination of this Agreement, Service Provider shall: (i) for tw",
+      "category": "services_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Covenant Not To Sue",
+            "Post-Termination Services",
+            "Uncapped Liability"
+          ],
+          "found_types": [
+            "Covenant Not To Sue",
+            "Post-Termination Services",
+            "Uncapped Liability"
+          ],
+          "matched_types": [
+            "Covenant Not To Sue",
+            "Post-Termination Services",
+            "Uncapped Liability"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 3. EXCLUSIVE DISTRIBUTION RIGHTS\nSupplier grants Distributor the exclusive right to distribute the Products in t",
+      "category": "distribution_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Competitive Restriction Exception",
+            "Exclusivity",
+            "Volume Restriction"
+          ],
+          "found_types": [
+            "Competitive Restriction Exception",
+            "Exclusivity",
+            "Volume Restriction"
+          ],
+          "matched_types": [
+            "Competitive Restriction Exception",
+            "Exclusivity",
+            "Volume Restriction"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 25. NON-COMPETE OBLIGATION\nFranchisee agrees that during the Term and for three (3) years following termination,",
+      "category": "franchise_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Competitive Restriction Exception",
+            "No-Solicit Of Customers",
+            "Non-Compete"
+          ],
+          "found_types": [
+            "Competitive Restriction Exception",
+            "No-Solicit Of Customers",
+            "Non-Compete"
+          ],
+          "matched_types": [
+            "Competitive Restriction Exception",
+            "No-Solicit Of Customers",
+            "Non-Compete"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 12. UNCAPPED LIABILITY FOR DATA BREACHES\nNotwithstanding any limitation of liability in this Agreement, Processo",
+      "category": "data_processing_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Audit Rights",
+            "Insurance",
+            "Uncapped Liability"
+          ],
+          "found_types": [
+            "Audit Rights",
+            "Insurance",
+            "Uncapped Liability"
+          ],
+          "matched_types": [
+            "Audit Rights",
+            "Insurance",
+            "Uncapped Liability"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 6. PERPETUAL LICENSE FOR DERIVED INSIGHTS\nUpon termination of this Agreement for any reason other than Customer'",
+      "category": "saas_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Irrevocable Or Perpetual License",
+            "Post-Termination Services",
+            "Source Code Escrow"
+          ],
+          "found_types": [
+            "Irrevocable Or Perpetual License",
+            "Post-Termination Services",
+            "Source Code Escrow"
+          ],
+          "matched_types": [
+            "Irrevocable Or Perpetual License",
+            "Post-Termination Services",
+            "Source Code Escrow"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 19. THIRD-PARTY BENEFICIARIES\nThe end-users who access Vendor's Platform through Client's services are intended ",
+      "category": "services_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 1.0,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Liquidated Damages",
+            "Third Party Beneficiary",
+            "Uncapped Liability"
+          ],
+          "found_types": [
+            "Liquidated Damages",
+            "Third Party Beneficiary",
+            "Uncapped Liability"
+          ],
+          "matched_types": [
+            "Liquidated Damages",
+            "Third Party Beneficiary",
+            "Uncapped Liability"
+          ]
+        }
+      },
+      "error": null
+    },
+    {
+      "input_preview": "SECTION 6. IP OWNERSHIP ASSIGNMENT\nConsultant irrevocably assigns to Client all intellectual property rights in any work",
+      "category": "consulting_agreement",
+      "scores": {
+        "ClauseStructureValidity": 1.0,
+        "ClassificationValidity": 1.0,
+        "ExpectedClauseType": 0.6667,
+        "RiskScoreValidity": 1.0,
+        "RiskFactorsPresence": 1.0,
+        "BenchmarkSimilarityValidity": 1.0,
+        "OutputStructureValidity": 1.0,
+        "Latency": 0.75,
+        "NoError": 1.0
+      },
+      "scorer_metadata": {
+        "ExpectedClauseType": {
+          "expected_types": [
+            "Change Of Control",
+            "Ip Ownership Assignment",
+            "Non-Compete"
+          ],
+          "found_types": [
+            "Change Of Control",
+            "IP Ownership Assignment",
+            "Non-Compete"
+          ],
+          "matched_types": [
+            "Change Of Control",
+            "Non-Compete"
+          ]
+        }
+      },
+      "error": null
+    }
+  ]
+}
